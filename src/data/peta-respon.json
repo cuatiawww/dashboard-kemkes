@@ -1,0 +1,36 @@
+{
+  "heroContent": {
+    "title": "DASHBOARD PENANGANAN KESEHATAN",
+    "provinsi": "PROVINSI ACEH, SUMATERA UTARA, SUMATERA BARAT",
+    "tahun": "TAHUN 2025",
+    "subtitle": "Dashboard ini menyajikan pemantauan terpadu kondisi kesehatan, respons kedaruratan, dan capaian layanan di Provinsi Aceh, Sumatera Utara, dan Sumatera Barat sebagai dasar pengambilan keputusan strategis penanganan kesehatan tahun 2025.",
+    "gambar": "/assets-dashboard/presiden.jpeg"
+  },
+  "petaRespon": {
+    "totalEMT": 45,
+    "totalHEOC": 12,
+    "totalTenagaCadanganKesehatan": 850,
+    "totalRelawan": 1523,
+    "totalPSC119": 28
+  },
+  "tenagaKesehatan": [
+    { "id": 1, "category": "Dokter Gigi", "aceh": 5, "sumut": 0, "sumbar": 5 },
+    { "id": 2, "category": "Dokter Gigi Spesialis", "aceh": 9, "sumut": 0, "sumbar": 0 },
+    { "id": 3, "category": "Dokter Spesialis", "aceh": 186, "sumut": 9, "sumbar": 75 },
+    { "id": 4, "category": "Dokter Umum", "aceh": 419, "sumut": 27, "sumbar": 142 },
+    { "id": 5, "category": "Perawat", "aceh": 669, "sumut": 60, "sumbar": 61 },
+    { "id": 6, "category": "Bidan", "aceh": 74, "sumut": 6, "sumbar": 8 },
+    { "id": 7, "category": "Tenaga Kefarmasian", "aceh": 140, "sumut": 6, "sumbar": 24 },
+    { "id": 8, "category": "Surveilans", "aceh": 25, "sumut": 55, "sumbar": 1 },
+    { "id": 9, "category": "Tenaga Gizi", "aceh": 39, "sumut": 4, "sumbar": 1 },
+    { "id": 10, "category": "Kesehatan Lingkungan", "aceh": 68, "sumut": 5, "sumbar": 5 },
+    { "id": 11, "category": "Kesehatan Masyarakat", "aceh": 25, "sumut": 0, "sumbar": 5 },
+    { "id": 12, "category": "Psikologi Klinis", "aceh": 22, "sumut": 0, "sumbar": 16 },
+    { "id": 13, "category": "Teknis Biomedika", "aceh": 28, "sumut": 0, "sumbar": 0 },
+    { "id": 14, "category": "Keterapian Fisik", "aceh": 0, "sumut": 0, "sumbar": 0 },
+    { "id": 15, "category": "Keteknisian Medis", "aceh": 0, "sumut": 0, "sumbar": 0 },
+    { "id": 16, "category": "Kesehatan Tradisional", "aceh": 0, "sumut": 0, "sumbar": 0 },
+    { "id": 17, "category": "Nakes Lainnya", "aceh": 54, "sumut": 0, "sumbar": 7 },
+    { "id": 18, "category": "Non Kesehatan", "aceh": 271, "sumut": 4, "sumbar": 145 }
+  ]
+}

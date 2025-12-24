@@ -1,0 +1,112 @@
+{
+  "totalKorban": {
+    "meninggal": 525,
+    "lukaBerat": 126,
+    "lukaRingan": 2159,
+    "hilang": 0,
+    "pengungsi": 483975
+  },
+  "korbanPerProvinsi": [
+    {
+      "provinsiId": "aceh",
+      "meninggal": 200,
+      "lukaBerat": 50,
+      "lukaRingan": 859,
+      "hilang": 0,
+      "pengungsi": 180000,
+      "totalKasus": 1109
+    },
+    {
+      "provinsiId": "sumut",
+      "meninggal": 250,
+      "lukaBerat": 56,
+      "lukaRingan": 1094,
+      "hilang": 0,
+      "pengungsi": 230000,
+      "totalKasus": 1400
+    },
+    {
+      "provinsiId": "sumbar",
+      "meninggal": 75,
+      "lukaBerat": 20,
+      "lukaRingan": 206,
+      "hilang": 0,
+      "pengungsi": 73975,
+      "totalKasus": 991
+    }
+  ],
+  "trendHarian": [
+    { "tanggal": "20 Nov", "meninggal": 45, "lukaBerat": 15, "lukaRingan": 180, "hilang": 8, "pengungsi": 25000 },
+    { "tanggal": "21 Nov", "meninggal": 67, "lukaBerat": 22, "lukaRingan": 320, "hilang": 12, "pengungsi": 48000 },
+    { "tanggal": "22 Nov", "meninggal": 89, "lukaBerat": 28, "lukaRingan": 456, "hilang": 15, "pengungsi": 72000 },
+    { "tanggal": "23 Nov", "meninggal": 112, "lukaBerat": 35, "lukaRingan": 598, "hilang": 14, "pengungsi": 95000 },
+    { "tanggal": "24 Nov", "meninggal": 145, "lukaBerat": 42, "lukaRingan": 745, "hilang": 13, "pengungsi": 118000 },
+    { "tanggal": "25 Nov", "meninggal": 178, "lukaBerat": 51, "lukaRingan": 892, "hilang": 12, "pengungsi": 142000 },
+    { "tanggal": "26 Nov", "meninggal": 203, "lukaBerat": 58, "lukaRingan": 1034, "hilang": 11, "pengungsi": 165000 },
+    { "tanggal": "27 Nov", "meninggal": 234, "lukaBerat": 65, "lukaRingan": 1176, "hilang": 10, "pengungsi": 189000 },
+    { "tanggal": "28 Nov", "meninggal": 267, "lukaBerat": 73, "lukaRingan": 1312, "hilang": 9, "pengungsi": 213000 },
+    { "tanggal": "29 Nov", "meninggal": 289, "lukaBerat": 79, "lukaRingan": 1445, "hilang": 8, "pengungsi": 237000 },
+    { "tanggal": "30 Nov", "meninggal": 312, "lukaBerat": 86, "lukaRingan": 1578, "hilang": 7, "pengungsi": 261000 },
+    { "tanggal": "01 Des", "meninggal": 334, "lukaBerat": 92, "lukaRingan": 1689, "hilang": 6, "pengungsi": 285000 },
+    { "tanggal": "02 Des", "meninggal": 356, "lukaBerat": 98, "lukaRingan": 1798, "hilang": 5, "pengungsi": 309000 },
+    { "tanggal": "03 Des", "meninggal": 378, "lukaBerat": 104, "lukaRingan": 1876, "hilang": 4, "pengungsi": 333000 },
+    { "tanggal": "04 Des", "meninggal": 398, "lukaBerat": 109, "lukaRingan": 1945, "hilang": 3, "pengungsi": 357000 },
+    { "tanggal": "05 Des", "meninggal": 418, "lukaBerat": 114, "lukaRingan": 2012, "hilang": 2, "pengungsi": 381000 },
+    { "tanggal": "06 Des", "meninggal": 437, "lukaBerat": 118, "lukaRingan": 2067, "hilang": 1, "pengungsi": 405000 },
+    { "tanggal": "07 Des", "meninggal": 456, "lukaBerat": 121, "lukaRingan": 2108, "hilang": 1, "pengungsi": 429000 },
+    { "tanggal": "08 Des", "meninggal": 472, "lukaBerat": 123, "lukaRingan": 2134, "hilang": 0, "pengungsi": 443000 },
+    { "tanggal": "09 Des", "meninggal": 485, "lukaBerat": 124, "lukaRingan": 2145, "hilang": 0, "pengungsi": 453000 },
+    { "tanggal": "10 Des", "meninggal": 495, "lukaBerat": 125, "lukaRingan": 2151, "hilang": 0, "pengungsi": 460000 },
+    { "tanggal": "11 Des", "meninggal": 502, "lukaBerat": 125, "lukaRingan": 2154, "hilang": 0, "pengungsi": 465000 },
+    { "tanggal": "12 Des", "meninggal": 508, "lukaBerat": 125, "lukaRingan": 2156, "hilang": 0, "pengungsi": 469000 },
+    { "tanggal": "13 Des", "meninggal": 513, "lukaBerat": 126, "lukaRingan": 2157, "hilang": 0, "pengungsi": 473000 },
+    { "tanggal": "14 Des", "meninggal": 517, "lukaBerat": 126, "lukaRingan": 2158, "hilang": 0, "pengungsi": 476000 },
+    { "tanggal": "15 Des", "meninggal": 519, "lukaBerat": 126, "lukaRingan": 2158, "hilang": 0, "pengungsi": 478000 },
+    { "tanggal": "16 Des", "meninggal": 521, "lukaBerat": 126, "lukaRingan": 2158, "hilang": 0, "pengungsi": 480000 },
+    { "tanggal": "17 Des", "meninggal": 522, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 481000 },
+    { "tanggal": "18 Des", "meninggal": 523, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 482000 },
+    { "tanggal": "19 Des", "meninggal": 524, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 482500 },
+    { "tanggal": "20 Des", "meninggal": 524, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 483000 },
+    { "tanggal": "21 Des", "meninggal": 525, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 483500 },
+    { "tanggal": "22 Des", "meninggal": 525, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 483750 },
+    { "tanggal": "23 Des", "meninggal": 525, "lukaBerat": 126, "lukaRingan": 2159, "hilang": 0, "pengungsi": 483975 }
+  ],
+  "kabupatenData": {
+    "aceh": [
+      { "kabupaten": "Aceh Besar", "kasus": 145 },
+      { "kabupaten": "Banda Aceh", "kasus": 198 },
+      { "kabupaten": "Pidie", "kasus": 87 },
+      { "kabupaten": "Aceh Utara", "kasus": 156 },
+      { "kabupaten": "Bireuen", "kasus": 112 },
+      { "kabupaten": "Aceh Timur", "kasus": 134 },
+      { "kabupaten": "Lhokseumawe", "kasus": 98 },
+      { "kabupaten": "Aceh Tengah", "kasus": 76 },
+      { "kabupaten": "Aceh Selatan", "kasus": 103 }
+    ],
+    "sumut": [
+      { "kabupaten": "Medan", "kasus": 287 },
+      { "kabupaten": "Deli Serdang", "kasus": 176 },
+      { "kabupaten": "Langkat", "kasus": 145 },
+      { "kabupaten": "Karo", "kasus": 98 },
+      { "kabupaten": "Simalungun", "kasus": 134 },
+      { "kabupaten": "Pematang Siantar", "kasus": 112 },
+      { "kabupaten": "Asahan", "kasus": 156 },
+      { "kabupaten": "Labuhanbatu", "kasus": 89 },
+      { "kabupaten": "Tapanuli Utara", "kasus": 76 },
+      { "kabupaten": "Binjai", "kasus": 67 },
+      { "kabupaten": "Tebing Tinggi", "kasus": 60 }
+    ],
+    "sumbar": [
+      { "kabupaten": "Padang", "kasus": 198 },
+      { "kabupaten": "Bukittinggi", "kasus": 134 },
+      { "kabupaten": "Agam", "kasus": 112 },
+      { "kabupaten": "Padang Pariaman", "kasus": 98 },
+      { "kabupaten": "Tanah Datar", "kasus": 87 },
+      { "kabupaten": "Solok", "kasus": 76 },
+      { "kabupaten": "Pesisir Selatan", "kasus": 89 },
+      { "kabupaten": "Pasaman", "kasus": 67 },
+      { "kabupaten": "Sijunjung", "kasus": 54 },
+      { "kabupaten": "Dharmasraya", "kasus": 76 }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "heroContent": {
+    "title": "DASHBOARD PENANGANAN KESEHATAN",
+    "provinsi": "PROVINSI ACEH, SUMATERA UTARA, SUMATERA BARAT",
+    "tahun": "TAHUN 2025",
+    "subtitle": "Dashboard ini menyajikan pemantauan terpadu kondisi kesehatan, respons kedaruratan, dan capaian layanan di Provinsi Aceh, Sumatera Utara, dan Sumatera Barat sebagai dasar pengambilan keputusan strategis penanganan kesehatan tahun 2025.",
+    "gambar": "/assets-dashboard/presiden.jpeg"
+  },
+  "informasiBencana": {
+    "jenisBencana": "Banjir dan Tanah Longsor",
+    "tanggalKejadian": "26 November 2025",
+    "wilayahTerdampak": "Provinsi Aceh, Sumatera Utara, dan Sumatera Barat",
+    "totalJiwaTerdampak": "1.2 Juta Jiwa"
+  },
+  "petaSebaran": {
+    "detailLokasi": [
+      {
+        "id": 1,
+        "provinsi": "Aceh",
+        "kabupaten": "Aceh Barat",
+        "kecamatan": "Kaway XVI",
+        "status": "Tinggi",
+        "koordinat": "4.7180, 95.8451"
+      },
+      {
+        "id": 2,
+        "provinsi": "Aceh",
+        "kabupaten": "Aceh Jaya",
+        "kecamatan": "Krueng Sabee",
+        "status": "Sedang",
+        "koordinat": "4.6879, 95.6066"
+      },
+      {
+        "id": 3,
+        "provinsi": "Sumatera Utara",
+        "kabupaten": "Langkat",
+        "kecamatan": "Sei Bingai",
+        "status": "Tinggi",
+        "koordinat": "3.6321, 98.0993"
+      },
+      {
+        "id": 4,
+        "provinsi": "Sumatera Barat",
+        "kabupaten": "Agam",
+        "kecamatan": "Tanjung Mutiara",
+        "status": "Rendah",
+        "koordinat": "-0.5270, 100.3735"
+      },
+      {
+        "id": 5,
+        "provinsi": "Sumatera Barat",
+        "kabupaten": "Padang Pariaman",
+        "kecamatan": "Sintuk Toboh Gadang",
+        "status": "Sedang",
+        "koordinat": "-0.4588, 100.3842"
+      }
+    ]
+  },
+  "wilayahTerdampak": {
+    "totalProvinsi": 3,
+    "totalKabupatenKota": 49,
+    "totalPendudukTerdampak": 1282662,
+    "totalPengungsian": 214,
+    "detailWilayah": [
+      {
+        "id": 1,
+        "provinsi": "Aceh",
+        "kabupatenKota": "Aceh Barat",
+        "kecamatan": 12,
+        "desa": 138,
+        "pendudukTerdampak": "45,230"
+      },
+      {
+        "id": 2,
+        "provinsi": "Aceh",
+        "kabupatenKota": "Aceh Jaya",
+        "kecamatan": 9,
+        "desa": 112,
+        "pendudukTerdampak": "38,150"
+      },
+      {
+        "id": 3,
+        "provinsi": "Sumatera Utara",
+        "kabupatenKota": "Langkat",
+        "kecamatan": 23,
+        "desa": 281,
+        "pendudukTerdampak": "210,500"
+      },
+      {
+        "id": 4,
+        "provinsi": "Sumatera Utara",
+        "kabupatenKota": "Deli Serdang",
+        "kecamatan": 22,
+        "desa": 414,
+        "pendudukTerdampak": "390,100"
+      },
+      {
+        "id": 5,
+        "provinsi": "Sumatera Barat",
+        "kabupatenKota": "Agam",
+        "kecamatan": 16,
+        "desa": 164,
+        "pendudukTerdampak": "95,200"
+      },
+      {
+        "id": 6,
+        "provinsi": "Sumatera Barat",
+        "kabupatenKota": "Padang Pariaman",
+        "kecamatan": 17,
+        "desa": 103,
+        "pendudukTerdampak": "85,300"
+      }
+    ]
+  },
+  "korban": {
+    "totalKorban": {
+      "meninggal": 525,
+      "lukaBerat": 126,
+      "lukaRingan": 2159,
+      "hilang": 0,
+      "pengungsi": 483975
+    },
+    "detailKabupaten": [
+      {
+        "id": 1,
+        "provinsi": "Aceh",
+        "kabupaten": "Aceh Barat",
+        "meninggal": 120,
+        "lukaBerat": 30,
+        "lukaRingan": 450,
+        "hilang": 0,
+        "mengungsi": "120,000"
+      },
+      {
+        "id": 2,
+        "provinsi": "Sumatera Utara",
+        "kabupaten": "Langkat",
+        "meninggal": 250,
+        "lukaBerat": 60,
+        "lukaRingan": 900,
+        "hilang": 0,
+        "mengungsi": "210,000"
+      },
+      {
+        "id": 3,
+        "provinsi": "Sumatera Barat",
+        "kabupaten": "Agam",
+        "meninggal": 155,
+        "lukaBerat": 36,
+        "lukaRingan": 809,
+        "hilang": 0,
+        "mengungsi": "153,975"
+      }
+    ]
+  },
+  "fasilitasKesehatan": {
+    "persentaseBerfungsional": 97.8,
+    "persentaseTerdampak": 26.42,
+    "rumahSakit": {
+      "data": [
+        { "name": "Aceh", "value": 6, "color": "#047D78" },
+        { "name": "Sumut", "value": 1, "color": "#00B0AA" },
+        { "name": "Sumbar", "value": 0, "color": "#60D5D0" }
+      ],
+      "total": 7
+    },
+    "puskesmas": {
+      "data": [
+        { "name": "Aceh", "value": 180, "color": "#047D78" },
+        { "name": "Sumut", "value": 57, "color": "#00B0AA" },
+        { "name": "Sumbar", "value": 8, "color": "#60D5D0" }
+      ],
+      "total": 245
+    },
+    "detailFasilitas": [
+      {
+        "id": 1,
+        "provinsi": "Aceh",
+        "tipeFaskes": "Rumah Sakit",
+        "nama": "RSU Cut Nyak Dhien",
+        "status": "Berfungsi",
+        "kapasitas": "200/200"
+      },
+      {
+        "id": 2,
+        "provinsi": "Aceh",
+        "tipeFaskes": "Puskesmas",
+        "nama": "Puskesmas Kaway XVI",
+        "status": "Rusak Ringan",
+        "kapasitas": "Tidak Tersedia"
+      },
+      {
+        "id": 3,
+        "provinsi": "Sumatera Utara",
+        "tipeFaskes": "Rumah Sakit",
+        "nama": "RSU St. Elisabeth",
+        "status": "Berfungsi",
+        "kapasitas": "150/150"
+      },
+      {
+        "id": 4,
+        "provinsi": "Sumatera Utara",
+        "tipeFaskes": "Puskesmas",
+        "nama": "Puskesmas Sei Bingai",
+        "status": "Rusak Berat",
+        "kapasitas": "Tidak Tersedia"
+      },
+      {
+        "id": 5,
+        "provinsi": "Sumatera Barat",
+        "tipeFaskes": "Rumah Sakit",
+        "nama": "RSU Lubuk Basung",
+        "status": "Berfungsi Terbatas",
+        "kapasitas": "75/100"
+      },
+      {
+        "id": 6,
+        "provinsi": "Sumatera Barat",
+        "tipeFaskes": "Puskesmas",
+        "nama": "Puskesmas Tanjung Mutiara",
+        "status": "Berfungsi",
+        "kapasitas": "Tersedia"
+      }
+    ]
+  }
+}

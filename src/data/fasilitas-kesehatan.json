@@ -1,0 +1,109 @@
+{
+  "totalFasilitas": {
+    "rumahSakit": 141,
+    "puskesmas": 735,
+    "klinik": 499,
+    "posyandu": 2766,
+    "tempTidur": 7500,
+    "alatMedis": 2156,
+    "tenagaMedis": 3845,
+    "tingkatKesiapsiagaan": 86
+  },
+  "rumahSakitPerProvinsi": [
+    { "provinsiId": "aceh", "value": 6, "color": "#047D78" },
+    { "provinsiId": "sumut", "value": 1, "color": "#00B0AA" },
+    { "provinsiId": "sumbar", "value": 0, "color": "#60D5D0" }
+  ],
+  "puskesmasPerProvinsi": [
+    { "provinsiId": "aceh", "value": 180, "color": "#047D78" },
+    { "provinsiId": "sumut", "value": 57, "color": "#00B0AA" },
+    { "provinsiId": "sumbar", "value": 8, "color": "#60D5D0" }
+  ],
+  "persentaseFaskes": {
+    "berfungsional": 97.8,
+    "terdampak": 26.42
+  },
+  "fasilitasPerProvinsi": [
+    {
+      "provinsiId": "aceh",
+      "rumahSakit": 45,
+      "puskesmas": 234,
+      "klinik": 156,
+      "posyandu": 890
+    },
+    {
+      "provinsiId": "sumut",
+      "rumahSakit": 58,
+      "puskesmas": 312,
+      "klinik": 198,
+      "posyandu": 1120
+    },
+    {
+      "provinsiId": "sumbar",
+      "rumahSakit": 38,
+      "puskesmas": 189,
+      "klinik": 145,
+      "posyandu": 756
+    }
+  ],
+  "kapasitasTempTidur": [
+    {
+      "provinsiId": "aceh",
+      "tersedia": 2450,
+      "terpakai": 1890,
+      "persentase": 77
+    },
+    {
+      "provinsiId": "sumut",
+      "tersedia": 3200,
+      "terpakai": 2680,
+      "persentase": 84
+    },
+    {
+      "provinsiId": "sumbar",
+      "tersedia": 1850,
+      "terpakai": 1420,
+      "persentase": 77
+    }
+  ],
+  "alatMedis": [
+    { "kategori": "Ventilator", "aceh": 145, "sumut": 198, "sumbar": 123 },
+    { "kategori": "Alat Monitoring", "aceh": 289, "sumut": 345, "sumbar": 234 },
+    { "kategori": "Alat Diagnostik", "aceh": 312, "sumut": 398, "sumbar": 267 },
+    { "kategori": "Alat Bedah", "aceh": 178, "sumut": 234, "sumbar": 189 },
+    { "kategori": "Ambulans", "aceh": 67, "sumut": 89, "sumbar": 54 }
+  ],
+  "obatEsensial": [
+    { "name": "Stok Tersedia", "value": 68, "color": "#047D78" },
+    { "name": "Stok Menipis", "value": 22, "color": "#F59E0B" },
+    { "name": "Stok Habis", "value": 10, "color": "#EF4444" }
+  ],
+  "tingkatKesiapsiagaan": [
+    { "kabupaten": "Banda Aceh", "tingkat": 95 },
+    { "kabupaten": "Medan", "tingkat": 92 },
+    { "kabupaten": "Padang", "tingkat": 88 },
+    { "kabupaten": "Aceh Besar", "tingkat": 85 },
+    { "kabupaten": "Deli Serdang", "tingkat": 87 },
+    { "kabupaten": "Padang Pariaman", "tingkat": 83 },
+    { "kabupaten": "Pidie", "tingkat": 78 },
+    { "kabupaten": "Langkat", "tingkat": 81 }
+  ],
+  "rumahSakitOperasional": [
+    { "name": "Beroperasional", "value": 265, "color": "#047D78" },
+    { "name": "Tidak Beroperasional", "value": 6, "color": "#EF4444" }
+  ],
+  "rumahSakitKerusakan": [
+    { "name": "Rusak Ringan", "value": 4, "color": "#FBBF24" },
+    { "name": "Rusak Sedang", "value": 1, "color": "#F97316" },
+    { "name": "Rusak Berat", "value": 1, "color": "#DC2626" }
+  ],
+  "puskesmasOperasional": [
+    { "name": "Beroperasional", "value": 180, "color": "#047D78" },
+    { "name": "Tidak Beroperasional", "value": 65, "color": "#EF4444" }
+  ],
+  "puskesmasKerusakan": [
+    { "name": "Rusak Ringan", "value": 35, "color": "#FBBF24" },
+    { "name": "Rusak Sedang", "value": 20, "color": "#F97316" },
+    { "name": "Rusak Berat", "value": 10, "color": "#DC2626" }
+  ]
+}

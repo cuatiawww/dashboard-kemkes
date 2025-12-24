@@ -1,0 +1,127 @@
+{
+  "statistikPenyakit": {
+    "totalPenyakit": 85,
+    "totalKasusDitangani": 92
+  },
+  "penyakitPerProvinsi": [
+    {
+      "id": 1,
+      "penyakit": "ISPA",
+      "aceh": 11501,
+      "sumut": 8758,
+      "sumbar": 8316
+    },
+    {
+      "id": 2,
+      "penyakit": "Penyakit Kulit",
+      "aceh": 9646,
+      "sumut": 10102,
+      "sumbar": 2792
+    },
+    {
+      "id": 3,
+      "penyakit": "Diare",
+      "aceh": 1793,
+      "sumut": 1703,
+      "sumbar": 425
+    },
+    {
+      "id": 4,
+      "penyakit": "ILI",
+      "aceh": 1686,
+      "sumut": 971,
+      "sumbar": "-"
+    },
+    {
+      "id": 5,
+      "penyakit": "Suspek Demam Tifoid",
+      "aceh": 270,
+      "sumut": 603,
+      "sumbar": "-"
+    },
+    {
+      "id": 6,
+      "penyakit": "Suspek Dengue",
+      "aceh": 13,
+      "sumut": 12,
+      "sumbar": "-"
+    },
+    {
+      "id": 7,
+      "penyakit": "Suspek Campak",
+      "aceh": 11,
+      "sumut": 0,
+      "sumbar": "-"
+    },
+    {
+      "id": 8,
+      "penyakit": "Suspek Leptospirosis",
+      "aceh": 2,
+      "sumut": 0,
+      "sumbar": "-"
+    },
+    {
+      "id": 9,
+      "penyakit": "Suspek Pertusis",
+      "aceh": 0,
+      "sumut": 0,
+      "sumbar": "-"
+    },
+    {
+      "id": 10,
+      "penyakit": "Malaria",
+      "aceh": "-",
+      "sumut": 0,
+      "sumbar": "-"
+    },
+    {
+      "id": 11,
+      "penyakit": "Hipertensi",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 3766
+    },
+    {
+      "id": 12,
+      "penyakit": "Gangguan Pencernaan",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 1916
+    },
+    {
+      "id": 13,
+      "penyakit": "Demam",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 1905
+    },
+    {
+      "id": 14,
+      "penyakit": "Pejal-Pegal",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 1304
+    },
+    {
+      "id": 15,
+      "penyakit": "Reumatik",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 876
+    },
+    {
+      "id": 16,
+      "penyakit": "Sakit Kepala",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 438
+    },
+    {
+      "id": 17,
+      "penyakit": "Luka-Luka",
+      "aceh": "-",
+      "sumut": "-",
+      "sumbar": 275
+    }
+  ]
+}

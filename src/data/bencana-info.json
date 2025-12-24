@@ -1,0 +1,23 @@
+{
+  "informasiUmum": {
+    "jenisBencana": "Banjir dan Tanah Longsor",
+    "tanggalKejadian": "26 November 2025",
+    "tahun": "2025",
+    "wilayahTerdampak": "Provinsi Aceh, Sumatera Utara, dan Sumatera Barat",
+    "totalJiwaTerdampak": "1.2 Juta Jiwa"
+  },
+  "heroContent": {
+    "title": "DASHBOARD PENANGANAN KESEHATAN",
+    "provinsi": "PROVINSI ACEH, SUMATERA UTARA, SUMATERA BARAT",
+    "tahun": "TAHUN 2025",
+    "subtitle": "Dashboard ini menyajikan pemantauan terpadu kondisi kesehatan, respons kedaruratan, dan capaian layanan di Provinsi Aceh, Sumatera Utara, dan Sumatera Barat sebagai dasar pengambilan keputusan strategis penanganan kesehatan tahun 2025.",
+    "gambar": "/assets-dashboard/presiden.jpeg"
+  },
+  "petaRespon": {
+    "totalEMT": 45,
+    "totalHEOC": 12,
+    "totalTenagaCadanganKesehatan": 850,
+    "totalRelawan": 1523,
+    "totalPSC119": 28
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "kapasitasTempTidur": [
+    {
+      "provinsi": "Aceh",
+      "tersedia": 2450,
+      "terpakai": 1890,
+      "persentase": 77
+    },
+    {
+      "provinsi": "Sumut",
+      "tersedia": 3200,
+      "terpakai": 2680,
+      "persentase": 84
+    },
+    {
+      "provinsi": "Sumbar",
+      "tersedia": 1850,
+      "terpakai": 1420,
+      "persentase": 77
+    }
+  ],
+  "fasilitasKesehatan": [
+    {
+      "provinsi": "Aceh",
+      "rumahSakit": 45,
+      "puskesmas": 234,
+      "klinik": 156,
+      "posyandu": 890
+    },
+    {
+      "provinsi": "Sumut",
+      "rumahSakit": 58,
+      "puskesmas": 312,
+      "klinik": 198,
+      "posyandu": 1120
+    },
+    {
+      "provinsi": "Sumbar",
+      "rumahSakit": 38,
+      "puskesmas": 189,
+      "klinik": 145,
+      "posyandu": 756
+    }
+  ],
+  "alatMedis": [
+    {
+      "kategori": "Ventilator",
+      "aceh": 145,
+      "sumut": 198,
+      "sumbar": 123
+    },
+    {
+      "kategori": "Alat Monitoring",
+      "aceh": 289,
+      "sumut": 345,
+      "sumbar": 234
+    },
+    {
+      "kategori": "Alat Diagnostik",
+      "aceh": 312,
+      "sumut": 398,
+      "sumbar": 267
+    },
+    {
+      "kategori": "Alat Bedah",
+      "aceh": 178,
+      "sumut": 234,
+      "sumbar": 189
+    },
+    {
+      "kategori": "Ambulans",
+      "aceh": 67,
+      "sumut": 89,
+      "sumbar": 54
+    }
+  ],
+  "obatEsensial": [
+    {
+      "name": "Stok Tersedia",
+      "value": 68,
+      "color": "#047D78"
+    },
+    {
+      "name": "Stok Menipis",
+      "value": 22,
+      "color": "#F59E0B"
+    },
+    {
+      "name": "Stok Habis",
+      "value": 10,
+      "color": "#EF4444"
+    }
+  ],
+  "tenagaMedisShift": [
+    {
+      "shift": "Shift Pagi",
+      "dokter": 145,
+      "perawat": 312,
+      "bidan": 89
+    },
+    {
+      "shift": "Shift Siang",
+      "dokter": 123,
+      "perawat": 289,
+      "bidan": 76
+    },
+    {
+      "shift": "Shift Malam",
+      "dokter": 98,
+      "perawat": 234,
+      "bidan": 67
+    }
+  ],
+  "kesiapsiagaan": [
+    {
+      "kabupaten": "Banda Aceh",
+      "tingkat": 95
+    },
+    {
+      "kabupaten": "Medan",
+      "tingkat": 92
+    },
+    {
+      "kabupaten": "Padang",
+      "tingkat": 88
+    },
+    {
+      "kabupaten": "Aceh Besar",
+      "tingkat": 85
+    },
+    {
+      "kabupaten": "Deli Serdang",
+      "tingkat": 87
+    },
+    {
+      "kabupaten": "Padang Pariaman",
+      "tingkat": 83
+    },
+    {
+      "kabupaten": "Pidie",
+      "tingkat": 78
+    },
+    {
+      "kabupaten": "Langkat",
+      "tingkat": 81
+    }
+  ],
+  "summary": {
+    "fasilitasKesehatan": 141,
+    "tempatTidur": 7500,
+    "alatMedis": 2156,
+    "tenagaMedis": 3845,
+    "tingkatKesiapsiagaan": 86
+  }
+}

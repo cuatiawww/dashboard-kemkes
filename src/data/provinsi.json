@@ -1,0 +1,43 @@
+{
+  "provinsi": [
+    {
+      "id": "aceh",
+      "nama": "Aceh",
+      "namaLengkap": "Provinsi Aceh",
+      "warna": "#047D78",
+      "jumlahKabupaten": 23,
+      "koordinat": {
+        "lat": 4.695135,
+        "lng": 96.7493993
+      }
+    },
+    {
+      "id": "sumut",
+      "nama": "Sumut",
+      "namaLengkap": "Provinsi Sumatera Utara",
+      "warna": "#00B0AA",
+      "jumlahKabupaten": 33,
+      "koordinat": {
+        "lat": 2.1153547,
+        "lng": 99.5450974
+      }
+    },
+    {
+      "id": "sumbar",
+      "nama": "Sumbar",
+      "namaLengkap": "Provinsi Sumatera Barat",
+      "warna": "#60D5D0",
+      "jumlahKabupaten": 19,
+      "koordinat": {
+        "lat": -0.7399397,
+        "lng": 100.8000051
+      }
+    }
+  ],
+  "statistikWilayah": {
+    "totalProvinsi": 3,
+    "totalKabupaten": 49,
+    "totalPendudukTerdampak": 1282662,
+    "totalPengungsian": 214
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "totalTenagaKesehatan": {
+    "dokter": 1468,
+    "perawat": 3899,
+    "bidan": 1743,
+    "spesialis": 1090,
+    "total": 8983
+  },
+  "tenagaPerProvinsi": [
+    {
+      "provinsiId": "aceh",
+      "dokter": 456,
+      "perawat": 1234,
+      "bidan": 567,
+      "farmasi": 234,
+      "kesmas": 189,
+      "spesialis": 345
+    },
+    {
+      "provinsiId": "sumut",
+      "dokter": 589,
+      "perawat": 1567,
+      "bidan": 678,
+      "farmasi": 312,
+      "kesmas": 245,
+      "spesialis": 456
+    },
+    {
+      "provinsiId": "sumbar",
+      "dokter": 423,
+      "perawat": 1098,
+      "bidan": 498,
+      "farmasi": 198,
+      "kesmas": 167,
+      "spesialis": 289
+    }
+  ],
+  "detailKategori": [
+    { "id": 1, "category": "Dokter Umum", "aceh": 245, "sumut": 389, "sumbar": 312, "total": 946 },
+    { "id": 2, "category": "Perawat", "aceh": 512, "sumut": 678, "sumbar": 543, "total": 1733 },
+    { "id": 3, "category": "Bidan", "aceh": 234, "sumut": 312, "sumbar": 267, "total": 813 },
+    { "id": 4, "category": "Farmasi", "aceh": 123, "sumut": 156, "sumbar": 134, "total": 413 },
+    { "id": 5, "category": "Kesehatan Masyarakat", "aceh": 89, "sumut": 112, "sumbar": 98, "total": 299 },
+    { "id": 6, "category": "Relawan Non-Klinis", "aceh": 456, "sumut": 589, "sumbar": 478, "total": 1523 },
+    { "id": 7, "category": "Spesialis Kedokteran Emergensi (Sp.EM)", "aceh": 45, "sumut": 67, "sumbar": 52, "total": 164 },
+    { "id": 8, "category": "Spesialis Penyakit Dalam (Sp.PD)", "aceh": 56, "sumut": 78, "sumbar": 64, "total": 198 },
+    { "id": 9, "category": "Spesialis Anak (Sp.A)", "aceh": 67, "sumut": 89, "sumbar": 73, "total": 229 },
+    { "id": 10, "category": "Spesialis Kebidanan & Kandungan (Sp.OG)", "aceh": 43, "sumut": 58, "sumbar": 49, "total": 150 },
+    { "id": 11, "category": "Spesialis Bedah (Sp.B)", "aceh": 34, "sumut": 45, "sumbar": 38, "total": 117 },
+    { "id": 12, "category": "Spesialis Anestesiologi (Sp.An)", "aceh": 28, "sumut": 39, "sumbar": 32, "total": 99 },
+    { "id": 13, "category": "Spesialis Ortopedi (Sp.OT)", "aceh": 25, "sumut": 34, "sumbar": 29, "total": 88 },
+    { "id": 14, "category": "Spesialis Paru (Sp.P)", "aceh": 21, "sumut": 28, "sumbar": 24, "total": 73 },
+    { "id": 15, "category": "Spesialis Saraf (Sp.N)", "aceh": 19, "sumut": 26, "sumbar": 22, "total": 67 },
+    { "id": 16, "category": "Spesialis Radiologi (Sp.Rad)", "aceh": 17, "sumut": 23, "sumbar": 19, "total": 59 },
+    { "id": 17, "category": "Spesialis Patologi Klinik (Sp.PK)", "aceh": 15, "sumut": 21, "sumbar": 17, "total": 53 },
+    { "id": 18, "category": "Ahli Gizi", "aceh": 67, "sumut": 89, "sumbar": 72, "total": 228 },
+    { "id": 19, "category": "Fisioterapis", "aceh": 45, "sumut": 61, "sumbar": 49, "total": 155 },
+    { "id": 20, "category": "Tenaga Laboratorium", "aceh": 78, "sumut": 103, "sumbar": 84, "total": 265 }
+  ],
+  "spesialisData": [
+    { "name": "Sp.EM", "value": 164, "color": "#047D78" },
+    { "name": "Sp.PD", "value": 198, "color": "#00B0AA" },
+    { "name": "Sp.A", "value": 229, "color": "#60D5D0" },
+    { "name": "Sp.OG", "value": 150, "color": "#2DD4BF" },
+    { "name": "Sp.B", "value": 117, "color": "#F59E0B" },
+    { "name": "Sp.An", "value": 99, "color": "#EF4444" },
+    { "name": "Lainnya", "value": 133, "color": "#8B5CF6" }
+  ],
+  "rasioPerPenduduk": [
+    { "kategori": "Dokter", "aceh": 12.5, "sumut": 13.8, "sumbar": 11.9, "standar": 15 },
+    { "kategori": "Perawat", "aceh": 34.2, "sumut": 36.7, "sumbar": 30.8, "standar": 35 },
+    { "kategori": "Bidan", "aceh": 15.8, "sumut": 15.9, "sumbar": 14.0, "standar": 16 },
+    { "kategori": "Farmasi", "aceh": 6.5, "sumut": 7.3, "sumbar": 5.6, "standar": 8 }
+  ],
+  "ketersediaanData": [
+    { "subject": "Dokter Umum", "A": 85, "fullMark": 100 },
+    { "subject": "Perawat", "A": 92, "fullMark": 100 },
+    { "subject": "Bidan", "A": 88, "fullMark": 100 },
+    { "subject": "Farmasi", "A": 78, "fullMark": 100 },
+    { "subject": "Kesmas", "A": 82, "fullMark": 100 },
+    { "subject": "Spesialis", "A": 75, "fullMark": 100 }
+  ],
+  "trendRekrutmen": [
+    { "bulan": "Jul", "dokter": 23, "perawat": 67, "bidan": 34, "spesialis": 12 },
+    { "bulan": "Agu", "dokter": 28, "perawat": 78, "bidan": 41, "spesialis": 15 },
+    { "bulan": "Sep", "dokter": 19, "perawat": 56, "bidan": 28, "spesialis": 9 },
+    { "bulan": "Okt", "dokter": 31, "perawat": 89, "bidan": 45, "spesialis": 18 },
+    { "bulan": "Nov", "dokter": 26, "perawat": 72, "bidan": 38, "spesialis": 14 },
+    { "bulan": "Des", "dokter": 34, "perawat": 94, "bidan": 52, "spesialis": 21 }
+  ],
+  "lokasiPenempatan": [
+    { "lokasi": "Rumah Sakit", "jumlah": 2456 },
+    { "lokasi": "Puskesmas", "jumlah": 1834 },
+    { "lokasi": "Klinik", "jumlah": 892 },
+    { "lokasi": "Pos Kesehatan", "jumlah": 567 },
+    { "lokasi": "Tim Mobile", "jumlah": 234 }
+  ],
+  "tenagaShift": [
+    { "shift": "Shift Pagi", "dokter": 145, "perawat": 312, "bidan": 89 },
+    { "shift": "Shift Siang", "dokter": 123, "perawat": 289, "bidan": 76 },
+    { "shift": "Shift Malam", "dokter": 98, "perawat": 234, "bidan": 67 }
+  ],
+  "petaResponTenaga": [
+    { "id": 1, "category": "Dokter Gigi", "aceh": 5, "sumut": 0, "sumbar": 5 },
+    { "id": 2, "category": "Dokter Gigi Spesialis", "aceh": 9, "sumut": 0, "sumbar": 0 },
+    { "id": 3, "category": "Dokter Spesialis", "aceh": 186, "sumut": 9, "sumbar": 75 },
+    { "id": 4, "category": "Dokter Umum", "aceh": 419, "sumut": 27, "sumbar": 142 },
+    { "id": 5, "category": "Perawat", "aceh": 669, "sumut": 60, "sumbar": 61 },
+    { "id": 6, "category": "Bidan", "aceh": 74, "sumut": 6, "sumbar": 8 },
+    { "id": 7, "category": "Tenaga Kefarmasian", "aceh": 140, "sumut": 6, "sumbar": 24 },
+    { "id": 8, "category": "Surveilans", "aceh": 25, "sumut": 55, "sumbar": 1 },
+    { "id": 9, "category": "Tenaga Gizi", "aceh": 39, "sumut": 4, "sumbar": 1 },
+    { "id": 10, "category": "Kesehatan Lingkungan", "aceh": 68, "sumut": 5, "sumbar": 5 },
+    { "id": 11, "category": "Kesehatan Masyarakat", "aceh": 25, "sumut": 0, "sumbar": 5 },
+    { "id": 12, "category": "Psikologi Klinis", "aceh": 22, "sumut": 0, "sumbar": 16 },
+    { "id": 13, "category": "Teknis Biomedika", "aceh": 28, "sumut": 0, "sumbar": 0 },
+    { "id": 14, "category": "Keterapian Fisik", "aceh": 0, "sumut": 0, "sumbar": 0 },
+    { "id": 15, "category": "Keteknisian Medis", "aceh": 0, "sumut": 0, "sumbar": 0 },
+    { "id": 16, "category": "Kesehatan Tradisional", "aceh": 0, "sumut": 0, "sumbar": 0 },
+    { "id": 17, "category": "Nakes Lainnya", "aceh": 54, "sumut": 0, "sumbar": 7 },
+    { "id": 18, "category": "Non Kesehatan", "aceh": 271, "sumut": 4, "sumbar": 145 }
+  ]
+}
